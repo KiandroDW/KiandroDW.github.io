@@ -634,11 +634,6 @@
         "stop_lat": "50.88887856145254",
         "stop_lon": "4.419981223615913"
     },
-    "gs:nmbssncb:8200136": {
-        "stop_name": "Troisvierges (LU)",
-        "stop_lat": "50.173035",
-        "stop_lon": "5.965376"
-    },
     "gs:nmbssncb:S8811163": {
         "stop_name": "Bordet",
         "stop_lat": "50.877801065569834",
@@ -724,11 +719,6 @@
         "stop_lat": "50.80919134299283",
         "stop_lon": "4.399997294826141"
     },
-    "gs:nmbssncb:8811007": {
-        "stop_name": "Schaarbeek",
-        "stop_lat": "50.87865132836583",
-        "stop_lon": "4.378442468032661"
-    },
     "gs:nmbssncb:S8811437": {
         "stop_name": "Bosvoorde",
         "stop_lat": "50.7947173420342",
@@ -773,11 +763,6 @@
         "stop_name": "Profondsart",
         "stop_lat": "50.69965930695497",
         "stop_lon": "4.545457665883087"
-    },
-    "nmbssncb:s-bonnbeuelde": {
-        "stop_name": "Bonn-Beuel (DE)",
-        "stop_lat": "50.691705",
-        "stop_lon": "6.051737"
     },
     "gs:nmbssncb:S8811601": {
         "stop_name": "Ottignies",
@@ -924,6 +909,11 @@
         "stop_lat": "50.87262439639627",
         "stop_lon": "4.289895149682111"
     },
+    "nmbssncb:s-meergrens": {
+        "stop_name": "MEER-GRENS",
+        "stop_lat": "51.485713",
+        "stop_lon": "4.734527"
+    },
     "gs:nmbssncb:S8812229": {
         "stop_name": "Groot-Bijgaarden",
         "stop_lat": "50.86830312635505",
@@ -1029,6 +1019,11 @@
         "stop_lat": "50.59964021349892",
         "stop_lon": "4.335075531785625"
     },
+    "nmbssncb:s-bonnbeuelde": {
+        "stop_name": "Bonn-Beuel (DE)",
+        "stop_lat": "50.691705",
+        "stop_lon": "6.051737"
+    },
     "gs:nmbssncb:S8814241": {
         "stop_name": "Lillois",
         "stop_lat": "50.645348383834545",
@@ -1043,6 +1038,11 @@
         "stop_name": "Waterloo",
         "stop_lat": "50.71542128188767",
         "stop_lon": "4.383430158174452"
+    },
+    "gs:nmbssncb:8811130": {
+        "stop_name": "Haren-Zuid",
+        "stop_lat": "50.889737014766624",
+        "stop_lon": "4.415329717455487"
     },
     "gs:nmbssncb:S8814308": {
         "stop_name": "Halle",
@@ -1214,6 +1214,11 @@
         "stop_lat": "51.428077248035244",
         "stop_lon": "4.463247430763449"
     },
+    "gs:nmbssncb:8811163": {
+        "stop_name": "Bordet",
+        "stop_lat": "50.877801065569834",
+        "stop_lon": "4.409984902623345"
+    },
     "gs:nmbssncb:S8821667": {
         "stop_name": "Nijlen",
         "stop_lat": "51.15973104795131",
@@ -1238,11 +1243,6 @@
         "stop_name": "Kapellen",
         "stop_lat": "51.31350929985734",
         "stop_lon": "4.432759539161157"
-    },
-    "gs:nmbssncb:8811130": {
-        "stop_name": "Haren-Zuid",
-        "stop_lat": "50.889737014766624",
-        "stop_lon": "4.415329717455487"
     },
     "gs:nmbssncb:S8821543": {
         "stop_name": "Sint-Mariaburg",
@@ -1343,6 +1343,11 @@
         "stop_name": "Londerzeel",
         "stop_lat": "51.00911456809682",
         "stop_lon": "4.299076901314873"
+    },
+    "gs:nmbssncb:8811189": {
+        "stop_name": "Vilvoorde",
+        "stop_lat": "50.924494043173866",
+        "stop_lon": "4.4331627822645"
     },
     "gs:nmbssncb:S8822137": {
         "stop_name": "Malderen",
@@ -1454,11 +1459,6 @@
         "stop_lat": "51.0810125040011",
         "stop_lon": "4.325002999427709"
     },
-    "gs:nmbssncb:8811163": {
-        "stop_name": "Bordet",
-        "stop_lat": "50.877801065569834",
-        "stop_lon": "4.409984902623345"
-    },
     "gs:nmbssncb:S8824158": {
         "stop_name": "Hoboken-Polder",
         "stop_lat": "51.182683",
@@ -1514,6 +1514,11 @@
         "stop_lat": "50.78447284691013",
         "stop_lon": "5.473832435283902"
     },
+    "gs:nmbssncb:8811197": {
+        "stop_name": "Merode",
+        "stop_lat": "50.83941534876006",
+        "stop_lon": "4.39982335740804"
+    },
     "gs:nmbssncb:S8831401": {
         "stop_name": "Diest",
         "stop_lat": "50.99338902699537",
@@ -1539,11 +1544,6 @@
         "stop_lat": "51.11735314699321",
         "stop_lon": "5.257879338369309"
     },
-    "gs:nmbssncb:8811189": {
-        "stop_name": "Vilvoorde",
-        "stop_lat": "50.924494043173866",
-        "stop_lon": "4.4331627822645"
-    },
     "gs:nmbssncb:S8832045": {
         "stop_name": "Balen",
         "stop_lat": "51.16903163924084",
@@ -1558,6 +1558,11 @@
         "stop_name": "Beringen",
         "stop_lat": "51.05057783559948",
         "stop_lon": "5.235862572592077"
+    },
+    "gs:nmbssncb:8811205": {
+        "stop_name": "Delta",
+        "stop_lat": "50.81839895095671",
+        "stop_lon": "4.403717183446168"
     },
     "gs:nmbssncb:S8832250": {
         "stop_name": "Zolder",
@@ -1639,6 +1644,11 @@
         "stop_lat": "50.922752649623746",
         "stop_lon": "4.701491678307316"
     },
+    "gs:nmbssncb:8811213": {
+        "stop_name": "Diegem",
+        "stop_lat": "50.89052125447162",
+        "stop_lon": "4.4427908612279765"
+    },
     "gs:nmbssncb:S8833209": {
         "stop_name": "Aarschot",
         "stop_lat": "50.98445951213443",
@@ -1663,11 +1673,6 @@
         "stop_name": "Testelt",
         "stop_lat": "51.00979475938292",
         "stop_lon": "4.945823062090105"
-    },
-    "gs:nmbssncb:8811197": {
-        "stop_name": "Merode",
-        "stop_lat": "50.83941534876006",
-        "stop_lon": "4.39982335740804"
     },
     "gs:nmbssncb:S8833274": {
         "stop_name": "Zichem",
@@ -1749,11 +1754,6 @@
         "stop_lat": "50.646392779294885",
         "stop_lon": "5.570424246556072"
     },
-    "gs:nmbssncb:8811205": {
-        "stop_name": "Delta",
-        "stop_lat": "50.81839895095671",
-        "stop_lon": "4.403717183446168"
-    },
     "gs:nmbssncb:S8841558": {
         "stop_name": "Luik-Carr\u00e9",
         "stop_lat": "50.640154173884795",
@@ -1768,6 +1768,11 @@
         "stop_name": "Milmort",
         "stop_lat": "50.69247780171714",
         "stop_lon": "5.600188817649281"
+    },
+    "gs:nmbssncb:8811221": {
+        "stop_name": "Zaventem",
+        "stop_lat": "50.885684873463305",
+        "stop_lon": "4.4698740436560715"
     },
     "gs:nmbssncb:S8841673": {
         "stop_name": "Liers",
@@ -1834,11 +1839,6 @@
         "stop_lat": "50.456877908314155",
         "stop_lon": "5.567055648128635"
     },
-    "gs:nmbssncb:8811213": {
-        "stop_name": "Diegem",
-        "stop_lat": "50.89052125447162",
-        "stop_lon": "4.4427908612279765"
-    },
     "gs:nmbssncb:S8842846": {
         "stop_name": "Hamoir",
         "stop_lat": "50.428156011677686",
@@ -1893,6 +1893,11 @@
         "stop_name": "Leman",
         "stop_lat": "50.60017639719837",
         "stop_lon": "5.468543245478619"
+    },
+    "gs:nmbssncb:8811247": {
+        "stop_name": "Nossegem",
+        "stop_lat": "50.88347917437234",
+        "stop_lon": "4.506028300386456"
     },
     "gs:nmbssncb:S8843240": {
         "stop_name": "Engis",
@@ -1959,11 +1964,6 @@
         "stop_lat": "50.565066719681276",
         "stop_lon": "5.723666779897545"
     },
-    "gs:nmbssncb:8811221": {
-        "stop_name": "Zaventem",
-        "stop_lat": "50.885684873463305",
-        "stop_lon": "4.4698740436560715"
-    },
     "gs:nmbssncb:S8844271": {
         "stop_name": "Trooz",
         "stop_lat": "50.573264705664705",
@@ -1979,10 +1979,10 @@
         "stop_lat": "50.54475544946392",
         "stop_lon": "5.81009095591835"
     },
-    "nmbssncb:s-meergrens": {
-        "stop_name": "MEER-GRENS",
-        "stop_lat": "51.485713",
-        "stop_lon": "4.734527"
+    "gs:nmbssncb:8811254": {
+        "stop_name": "Kortenberg",
+        "stop_lat": "50.89304482483142",
+        "stop_lon": "4.543305386908723"
     },
     "gs:nmbssncb:S8844339": {
         "stop_name": "Theux",
@@ -2084,11 +2084,6 @@
         "stop_lat": "50.55729495521207",
         "stop_lon": "4.697754135383076"
     },
-    "gs:nmbssncb:8811247": {
-        "stop_name": "Nossegem",
-        "stop_lat": "50.88347917437234",
-        "stop_lon": "4.506028300386456"
-    },
     "gs:nmbssncb:S8861333": {
         "stop_name": "Mazy",
         "stop_lat": "50.51344432123453",
@@ -2108,6 +2103,11 @@
         "stop_name": "Saint-Denis-Bovesse",
         "stop_lat": "50.52139703990369",
         "stop_lon": "4.767946580265665"
+    },
+    "gs:nmbssncb:8811262": {
+        "stop_name": "Erps-Kwerps",
+        "stop_lat": "50.896594029975866",
+        "stop_lon": "4.584982154819628"
     },
     "gs:nmbssncb:S8861440": {
         "stop_name": "Rhisnes",
@@ -2174,11 +2174,6 @@
         "stop_lat": "50.617467",
         "stop_lon": "3.26377"
     },
-    "gs:nmbssncb:8811254": {
-        "stop_name": "Kortenberg",
-        "stop_lat": "50.89304482483142",
-        "stop_lon": "4.543305386908723"
-    },
     "gs:nmbssncb:S8863404": {
         "stop_name": "Andenne",
         "stop_lat": "50.496766495514315",
@@ -2198,6 +2193,11 @@
         "stop_name": "Nam\u00eache",
         "stop_lat": "50.47018609431444",
         "stop_lon": "4.998105252052512"
+    },
+    "nmbssncb:s-annappesfr": {
+        "stop_name": "Annappes (FR)",
+        "stop_lat": "50.617467",
+        "stop_lon": "3.26377"
     },
     "gs:nmbssncb:S8863461": {
         "stop_name": "Marche-les-Dames",
@@ -2238,6 +2238,11 @@
         "stop_name": "Houyet",
         "stop_lat": "50.1898806415955",
         "stop_lon": "5.006137679202253"
+    },
+    "gs:nmbssncb:8015577": {
+        "stop_name": "Bonn-Beuel (DE)",
+        "stop_lat": "50.691705",
+        "stop_lon": "6.051737"
     },
     "gs:nmbssncb:S8863867": {
         "stop_name": "Beauraing",
@@ -2324,6 +2329,11 @@
         "stop_lat": "50.36813928486583",
         "stop_lon": "5.02283894251099"
     },
+    "gs:nmbssncb:8811270": {
+        "stop_name": "Veltem",
+        "stop_lat": "50.900591892772596",
+        "stop_lon": "4.633505414621676"
+    },
     "gs:nmbssncb:S8864949": {
         "stop_name": "Courri\u00e8re",
         "stop_lat": "50.38742051607249",
@@ -2348,11 +2358,6 @@
         "stop_name": "Poix-Saint-Hubert",
         "stop_lat": "50.019468204217624",
         "stop_lon": "5.292572713371414"
-    },
-    "gs:nmbssncb:8811262": {
-        "stop_name": "Erps-Kwerps",
-        "stop_lat": "50.896594029975866",
-        "stop_lon": "4.584982154819628"
     },
     "gs:nmbssncb:S8865300": {
         "stop_name": "Bertrix",
@@ -2408,6 +2413,11 @@
         "stop_name": "Neufch\u00e2teau",
         "stop_lat": "49.85426269816129",
         "stop_lon": "5.452443462365516"
+    },
+    "gs:nmbssncb:8811288": {
+        "stop_name": "Herent",
+        "stop_lat": "50.90363222459015",
+        "stop_lon": "4.672167443003991"
     },
     "gs:nmbssncb:S8866407": {
         "stop_name": "Virton",
@@ -2474,11 +2484,6 @@
         "stop_lat": "50.53522199194603",
         "stop_lon": "4.363703078143773"
     },
-    "gs:nmbssncb:8811270": {
-        "stop_name": "Veltem",
-        "stop_lat": "50.900591892772596",
-        "stop_lon": "4.633505414621676"
-    },
     "gs:nmbssncb:S8871365": {
         "stop_name": "Pont-\u00e0-Celles",
         "stop_lat": "50.51384597403346",
@@ -2493,6 +2498,11 @@
         "stop_name": "Godarville",
         "stop_lat": "50.49292442460917",
         "stop_lon": "4.29026021762454"
+    },
+    "gs:nmbssncb:8811304": {
+        "stop_name": "Brussel-Luxemburg",
+        "stop_lat": "50.838869070010446",
+        "stop_lon": "4.374020333800672"
     },
     "gs:nmbssncb:S8871415": {
         "stop_name": "Pi\u00e9ton",
@@ -2604,11 +2614,6 @@
         "stop_lat": "50.40985",
         "stop_lon": "3.684115"
     },
-    "gs:nmbssncb:8811288": {
-        "stop_name": "Herent",
-        "stop_lat": "50.90363222459015",
-        "stop_lon": "4.672167443003991"
-    },
     "gs:nmbssncb:S8872587": {
         "stop_name": "La Roche (brabant)",
         "stop_lat": "50.61023284145013",
@@ -2689,11 +2694,6 @@
         "stop_lat": "50.44909610204209",
         "stop_lon": "4.6305520378332075"
     },
-    "gs:nmbssncb:8811304": {
-        "stop_name": "Brussel-Luxemburg",
-        "stop_lat": "50.838869070010446",
-        "stop_lon": "4.374020333800672"
-    },
     "gs:nmbssncb:S8874724": {
         "stop_name": "Jemeppe-sur-Sambre",
         "stop_lat": "50.45091714536993",
@@ -2708,6 +2708,11 @@
         "stop_name": "Mariembourg",
         "stop_lat": "50.09531545153556",
         "stop_lon": "4.52545948917456"
+    },
+    "gs:nmbssncb:8811403": {
+        "stop_name": "Mouterij",
+        "stop_lat": "50.83009198858447",
+        "stop_lon": "4.379626540735409"
     },
     "gs:nmbssncb:S8875127": {
         "stop_name": "Couvin",
@@ -2748,6 +2753,11 @@
         "stop_name": "Nimy",
         "stop_lat": "50.471649176312425",
         "stop_lon": "3.956086919496992"
+    },
+    "gs:nmbssncb:8811411": {
+        "stop_name": "Etterbeek",
+        "stop_lat": "50.82222303653938",
+        "stop_lon": "4.3895912016200125"
     },
     "gs:nmbssncb:S8881430": {
         "stop_name": "Havr\u00e9",
@@ -2869,6 +2879,11 @@
         "stop_lat": "50.69169512502654",
         "stop_lon": "4.205808764718373"
     },
+    "gs:nmbssncb:8811429": {
+        "stop_name": "Watermaal",
+        "stop_lat": "50.80919134299283",
+        "stop_lon": "4.399997294826141"
+    },
     "gs:nmbssncb:S8884004": {
         "stop_name": "Saint-Ghislain",
         "stop_lat": "50.44281170331363",
@@ -2893,11 +2908,6 @@
         "stop_name": "Thulin",
         "stop_lat": "50.42318728452079",
         "stop_lon": "3.744784150256435"
-    },
-    "gs:nmbssncb:8811403": {
-        "stop_name": "Mouterij",
-        "stop_lat": "50.83009198858447",
-        "stop_lon": "4.379626540735409"
     },
     "gs:nmbssncb:S8884541": {
         "stop_name": "Quaregnon",
@@ -2954,6 +2964,11 @@
         "stop_lat": "50.547590843798254",
         "stop_lon": "3.495565963311197"
     },
+    "gs:nmbssncb:8811437": {
+        "stop_name": "Bosvoorde",
+        "stop_lat": "50.7947173420342",
+        "stop_lon": "4.408163375917535"
+    },
     "gs:nmbssncb:S8885704": {
         "stop_name": "Moeskroen",
         "stop_lat": "50.74083003480852",
@@ -2983,11 +2998,6 @@
         "stop_name": "Mamer (LU)",
         "stop_lat": "49.643827",
         "stop_lon": "5.904205"
-    },
-    "gs:nmbssncb:8811411": {
-        "stop_name": "Etterbeek",
-        "stop_lat": "50.82222303653938",
-        "stop_lon": "4.3895912016200125"
     },
     "gs:nmbssncb:S8886058": {
         "stop_name": "M\u00e9vergnies-Attre",
@@ -3043,6 +3053,11 @@
         "stop_name": "Brugge",
         "stop_lat": "51.197136708231284",
         "stop_lon": "3.216460159057239"
+    },
+    "gs:nmbssncb:8811445": {
+        "stop_name": "Groenendaal",
+        "stop_lat": "50.766074602347025",
+        "stop_lon": "4.44946649327332"
     },
     "gs:nmbssncb:S8891033": {
         "stop_name": "Brugge-Sint-Pieters",
@@ -3109,11 +3124,6 @@
         "stop_lat": "51.29470053860237",
         "stop_lon": "3.1944269090883224"
     },
-    "gs:nmbssncb:8811429": {
-        "stop_name": "Watermaal",
-        "stop_lat": "50.80919134299283",
-        "stop_lon": "4.399997294826141"
-    },
     "gs:nmbssncb:S8891645": {
         "stop_name": "Heist",
         "stop_lat": "51.333921129524164",
@@ -3169,6 +3179,11 @@
         "stop_lat": "50.99070806938086",
         "stop_lon": "3.3304398659512047"
     },
+    "gs:nmbssncb:8811460": {
+        "stop_name": "Hoeilaart",
+        "stop_lat": "50.76018438231837",
+        "stop_lon": "4.467430110838788"
+    },
     "gs:nmbssncb:S8892288": {
         "stop_name": "Aarsele",
         "stop_lat": "50.984530301212416",
@@ -3193,11 +3208,6 @@
         "stop_name": "Kortemark",
         "stop_lat": "51.02511801907088",
         "stop_lon": "3.0434915135471945"
-    },
-    "gs:nmbssncb:8811437": {
-        "stop_name": "Bosvoorde",
-        "stop_lat": "50.7947173420342",
-        "stop_lon": "4.408163375917535"
     },
     "gs:nmbssncb:S8892452": {
         "stop_name": "Diksmuide",
@@ -3294,6 +3304,11 @@
         "stop_lat": "51.03863864433086",
         "stop_lon": "3.756314201080694"
     },
+    "gs:nmbssncb:8811510": {
+        "stop_name": "Terhulpen",
+        "stop_lat": "50.73813725704175",
+        "stop_lon": "4.49744232063652"
+    },
     "gs:nmbssncb:S8893211": {
         "stop_name": "Wondelgem",
         "stop_lat": "51.08831484117941",
@@ -3318,11 +3333,6 @@
         "stop_name": "Sint-Gillis",
         "stop_lat": "51.02170966107413",
         "stop_lon": "4.1178516659464615"
-    },
-    "gs:nmbssncb:8811445": {
-        "stop_name": "Groenendaal",
-        "stop_lat": "50.766074602347025",
-        "stop_lon": "4.44946649327332"
     },
     "gs:nmbssncb:S8893518": {
         "stop_name": "Oudegem",
@@ -3378,6 +3388,11 @@
         "stop_name": "Beervelde",
         "stop_lat": "51.08713438515064",
         "stop_lon": "3.8795556030858793"
+    },
+    "gs:nmbssncb:8811528": {
+        "stop_name": "Genval",
+        "stop_lat": "50.72573249226183",
+        "stop_lon": "4.5148950196706"
     },
     "gs:nmbssncb:S8894201": {
         "stop_name": "Lokeren",
@@ -3444,11 +3459,6 @@
         "stop_lat": "50.970996407362456",
         "stop_lon": "3.9851091061960426"
     },
-    "gs:nmbssncb:8811460": {
-        "stop_name": "Hoeilaart",
-        "stop_lat": "50.76018438231837",
-        "stop_lon": "4.467430110838788"
-    },
     "gs:nmbssncb:S8895091": {
         "stop_name": "Erembodegem",
         "stop_lat": "50.91961658119228",
@@ -3514,6 +3524,11 @@
         "stop_lat": "49.643827",
         "stop_lon": "5.904205"
     },
+    "gs:nmbssncb:8811536": {
+        "stop_name": "Rixensart",
+        "stop_lat": "50.71155578111591",
+        "stop_lon": "4.533163906148249"
+    },
     "gs:nmbssncb:S8895463": {
         "stop_name": "Bambrugge",
         "stop_lat": "50.91370475992947",
@@ -3538,11 +3553,6 @@
         "stop_name": "Lierde",
         "stop_lat": "50.81617851641511",
         "stop_lon": "3.82647879327412"
-    },
-    "nmbssncb:s-dippachreckangelu": {
-        "stop_name": "Dippach-Reckange (LU)",
-        "stop_lat": "49.643827",
-        "stop_lon": "5.904205"
     },
     "gs:nmbssncb:S8895612": {
         "stop_name": "Viane-Moerbeke",
@@ -3584,11 +3594,6 @@
         "stop_lat": "50.81306664073168",
         "stop_lon": "3.972107425177449"
     },
-    "gs:nmbssncb:8200940": {
-        "stop_name": "Rodange (LU)",
-        "stop_lat": "49.551786",
-        "stop_lon": "5.824954"
-    },
     "gs:nmbssncb:S8895752": {
         "stop_name": "Eichem",
         "stop_lat": "50.82401834822246",
@@ -3628,11 +3633,6 @@
         "stop_name": "Welle",
         "stop_lat": "50.90314454445052",
         "stop_lon": "4.0505263672980965"
-    },
-    "gs:nmbssncb:8400131": {
-        "stop_name": "Breda (NL)",
-        "stop_lat": "51.485713",
-        "stop_lon": "4.734527"
     },
     "gs:nmbssncb:S8895869": {
         "stop_name": "Haaltert",
@@ -3679,16 +3679,6 @@
         "stop_lat": "50.79947315882453",
         "stop_lon": "3.1138321588245326"
     },
-    "gs:nmbssncb:8400234": {
-        "stop_name": "Eygelshoven markt",
-        "stop_lat": "50.718497",
-        "stop_lon": "6.041265"
-    },
-    "gs:nmbssncb:8811510": {
-        "stop_name": "Terhulpen",
-        "stop_lat": "50.73813725704175",
-        "stop_lon": "4.49744232063652"
-    },
     "gs:nmbssncb:S8896370": {
         "stop_name": "Wevelgem",
         "stop_lat": "50.81156580551225",
@@ -3703,6 +3693,11 @@
         "stop_name": "Wervik",
         "stop_lat": "50.78188957371217",
         "stop_lon": "3.0469725669449192"
+    },
+    "nmbssncb:s-ascqfr": {
+        "stop_name": "Ascq (FR)",
+        "stop_lat": "50.617467",
+        "stop_lon": "3.26377"
     },
     "gs:nmbssncb:S8896412": {
         "stop_name": "Komen",
@@ -3729,11 +3724,6 @@
         "stop_lat": "50.92113434956954",
         "stop_lon": "3.2120874477234715"
     },
-    "gs:nmbssncb:8400424": {
-        "stop_name": "Maastricht (NL)",
-        "stop_lat": "50.758783",
-        "stop_lon": "5.703079"
-    },
     "gs:nmbssncb:S8896925": {
         "stop_name": "Ingelmunster",
         "stop_lat": "50.91426849517887",
@@ -3749,20 +3739,15 @@
         "stop_lat": "50.718497",
         "stop_lon": "6.041265"
     },
-    "nmbssncb:s-annappesfr": {
-        "stop_name": "Annappes (FR)",
-        "stop_lat": "50.617467",
-        "stop_lon": "3.26377"
+    "gs:nmbssncb:8400526": {
+        "stop_name": "Roosendaal (NL)",
+        "stop_lat": "51.469135",
+        "stop_lon": "4.4489"
     },
-    "gs:nmbssncb:8015577": {
-        "stop_name": "Bonn-Beuel (DE)",
-        "stop_lat": "50.691705",
-        "stop_lon": "6.051737"
-    },
-    "nmbssncb:s-ascqfr": {
-        "stop_name": "Ascq (FR)",
-        "stop_lat": "50.617467",
-        "stop_lon": "3.26377"
+    "gs:nmbssncb:8811544": {
+        "stop_name": "Profondsart",
+        "stop_lat": "50.69965930695497",
+        "stop_lon": "4.545457665883087"
     },
     "nmbssncb:s-athusfrontire": {
         "stop_name": "Athus-Fronti\u00e8re",
@@ -3779,10 +3764,10 @@
         "stop_lat": "50.329088",
         "stop_lon": "3.908248"
     },
-    "gs:nmbssncb:8400434": {
-        "stop_name": "Meerssen",
-        "stop_lat": "50.758783",
-        "stop_lon": "5.703079"
+    "nmbssncb:s-dippachreckangelu": {
+        "stop_name": "Dippach-Reckange (LU)",
+        "stop_lat": "49.643827",
+        "stop_lon": "5.904205"
     },
     "nmbssncb:s-drauffeltlu": {
         "stop_name": "Drauffelt (LU)",
@@ -3814,6 +3799,11 @@
         "stop_lat": "51.46908822931659",
         "stop_lon": "4.448916980721837"
     },
+    "gs:nmbssncb:8200136": {
+        "stop_name": "Troisvierges (LU)",
+        "stop_lat": "50.173035",
+        "stop_lon": "5.965376"
+    },
     "nmbssncb:s-ettelbrucklu": {
         "stop_name": "Ettelbruck (LU)",
         "stop_lat": "49.643827",
@@ -3838,11 +3828,6 @@
         "stop_name": "P\u00e9tange (LU)",
         "stop_lat": "49.560596796467806",
         "stop_lon": "5.82802486799637"
-    },
-    "gs:nmbssncb:8400526": {
-        "stop_name": "Roosendaal (NL)",
-        "stop_lat": "51.469135",
-        "stop_lon": "4.4489"
     },
     "nmbssncb:s-goebelsmuhle": {
         "stop_name": "GOEBELSMUHLE",
@@ -3899,6 +3884,11 @@
         "stop_lat": "49.55818394165489",
         "stop_lon": "5.827290134565749"
     },
+    "gs:nmbssncb:8200940": {
+        "stop_name": "Rodange (LU)",
+        "stop_lat": "49.551786",
+        "stop_lon": "5.824954"
+    },
     "nmbssncb:s-kleinbettingenlu": {
         "stop_name": "Kleinbettingen (LU)",
         "stop_lat": "49.643827",
@@ -3923,6 +3913,11 @@
         "stop_name": "Wien HBF (AT)",
         "stop_lat": "49.643827",
         "stop_lon": "5.904205"
+    },
+    "gs:nmbssncb:8811007": {
+        "stop_name": "Schaarbeek",
+        "stop_lat": "50.87865132836583",
+        "stop_lon": "4.378442468032661"
     },
     "nmbssncb:s-kolnehrenfeld": {
         "stop_name": "KOLN-EHRENFELD",
@@ -3953,6 +3948,11 @@
         "stop_name": "Mamer-Lyc\u00e9e (LU)",
         "stop_lat": "49.643827",
         "stop_lon": "5.904205"
+    },
+    "gs:nmbssncb:8400131": {
+        "stop_name": "Breda (NL)",
+        "stop_lat": "51.485713",
+        "stop_lon": "4.734527"
     },
     "nmbssncb:s-lilleflandresfr": {
         "stop_name": "Lille Flandres (FR)",
@@ -4009,6 +4009,11 @@
         "stop_lat": "50.758783",
         "stop_lon": "5.703079"
     },
+    "gs:nmbssncb:8400234": {
+        "stop_name": "Eygelshoven markt",
+        "stop_lat": "50.718497",
+        "stop_lon": "6.041265"
+    },
     "nmbssncb:s-merschlu": {
         "stop_name": "Mersch (LU)",
         "stop_lat": "49.643827",
@@ -4064,6 +4069,11 @@
         "stop_lat": "50.718497",
         "stop_lon": "6.041265"
     },
+    "gs:nmbssncb:8400424": {
+        "stop_name": "Maastricht (NL)",
+        "stop_lat": "50.758783",
+        "stop_lon": "5.703079"
+    },
     "nmbssncb:s-pontdeboisfr": {
         "stop_name": "Pont de Bois (FR)",
         "stop_lat": "50.617467",
@@ -4116,6 +4126,11 @@
     },
     "gs:nmbssncb:8400426": {
         "stop_name": "Maastricht Brightlands (NL)",
+        "stop_lat": "50.758783",
+        "stop_lon": "5.703079"
+    },
+    "gs:nmbssncb:8400434": {
+        "stop_name": "Meerssen",
         "stop_lat": "50.758783",
         "stop_lon": "5.703079"
     },
@@ -4253,21 +4268,6 @@
         "stop_name": "Clervaux (LU)",
         "stop_lat": "50.173035",
         "stop_lon": "5.965376"
-    },
-    "gs:nmbssncb:8811528": {
-        "stop_name": "Genval",
-        "stop_lat": "50.72573249226183",
-        "stop_lon": "4.5148950196706"
-    },
-    "gs:nmbssncb:8811536": {
-        "stop_name": "Rixensart",
-        "stop_lat": "50.71155578111591",
-        "stop_lon": "4.533163906148249"
-    },
-    "gs:nmbssncb:8811544": {
-        "stop_name": "Profondsart",
-        "stop_lat": "50.69965930695497",
-        "stop_lon": "4.545457665883087"
     },
     "gs:nmbssncb:8811601": {
         "stop_name": "Ottignies",
